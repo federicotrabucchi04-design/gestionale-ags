@@ -1,2 +1,2 @@
-Ultimo backup: 2026-12-16T14:59:07.679Z
-File: /home/runner/work/gestionale-ags/gestionale-ags/backups/gestionale-ags-2026-12-16.json
+Ultimo backup: 2026-12-17T10:41:44.743Z
+File: /home/runner/work/gestionale-ags/gestionale-ags/backups/gestionale-ags-2026-12-17.json
